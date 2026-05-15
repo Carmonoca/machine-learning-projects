@@ -85,4 +85,3 @@ Desenvolvimento de um chatbot em Python com NLP para detecção de intenções d
 
 **Fernanda Carmona de Carvalho**
 Graduação em Computação em Nuvem — FIAP (2024–2025)
-Pós-Graduação em Data Science & AI — FIAP (2026–)
