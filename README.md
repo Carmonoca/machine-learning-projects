@@ -1,6 +1,6 @@
 # Machine Learning Projects — Graduação FIAP
 
-Este repositório reúne todos os projetos práticos desenvolvidos ao longo da **Graduação em Computação em Nuvem com foco em IA e Ciência de Dados** na FIAP.
+Este repositório reúne todos os projetos práticos desenvolvidos ao longo da **Graduação em Computação em Nuvem** na FIAP.
 
 Cada diretório corresponde a um checkpoint da disciplina de Inteligência Artificial, com implementações em Python usando Jupyter Notebooks.
 
